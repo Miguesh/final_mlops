@@ -1,4 +1,4 @@
-# Salary prediction · MLOps course project
+# Salary prediction · MLOps project
 
 A collaborative project by Miguel Angel Sierra Hayer and Santiago Restrepo. It explores how to prepare data science salary records, compare regression models, and expose a trained estimator through a small FastAPI service.
 
